@@ -1,0 +1,46 @@
+﻿@model webcamp.Models.Registration
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-body">
+
+            <h3 class="text-center mb-3">編輯報名資料</h3>
+
+            <form method="post">
+
+                <input type="hidden" asp-for="Id" />
+
+                <div class="mb-2">
+                    <label>姓名</label>
+                    <input asp-for="Name" class="form-control" />
+                </div>
+
+                <div class="mb-2">
+                    <label>系級</label>
+                    <input asp-for="Department" class="form-control" />
+                </div>
+
+                <div class="mb-2">
+                    <label>手機</label>
+                    <input asp-for="Phone" class="form-control" />
+                </div>
+
+                <div class="mb-2">
+                    <label>Email</label>
+                    <input asp-for="Email" class="form-control" />
+                </div>
+
+                <div class="mb-2">
+                    <label>飲食</label>
+                    <input asp-for="FoodPreference" class="form-control" />
+                </div>
+
+                <button type="submit" class="btn btn-success w-100 mt-3">
+                    儲存修改
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</div>
